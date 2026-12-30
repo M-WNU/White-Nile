@@ -1,6 +1,0 @@
-/* توحيد شكل الصفحات مع لوحة التحكم */
-:root{--bg:#f7f6f3;--border:#e7e5e4;--shadow:0 1px 3px rgba(15,23,42,.08)}
-button,a[class*="btn"]{border-radius:999px!important}
-input,textarea,select{border-radius:10px!important}
-[class*="card"]{border-radius:14px!important}
-:focus-visible{outline:3px solid #fdba74;outline-offset:2px}
