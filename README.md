@@ -65,7 +65,7 @@
 
 ## 🛠️ التقنيات المستخدمة (Tech Stack)
 
-تم بناء المشروع باستخدام مجموعة من أحدث التقنيات المعيارية لضمان خفة الوزن وسرعة التحميل:
+تم بناء المشروع باستخدام مجموعة من أحدث التقنيات المعيارية لضمان خفة الوزن وسرعة التحميل: 
 
 * **Frontend:** HTML5, CSS3, JavaScript (ES6+)
 * **Styling & Effects:** Modern CSS (Flexbox, Grid, CSS Variables, Glassmorphism UI)
