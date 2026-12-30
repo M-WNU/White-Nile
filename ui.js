@@ -27,8 +27,8 @@ db.collection('portal').get().then(snap=>{
   $('tab-home').prepend(card); document.body.classList.add('has-smart');
 }).catch(console.error);
 
-// 3) شعار الجامعة: يظهر إذا أضفت logo.png
-const logo=new Image(); logo.alt='شعار الجامعة'; logo.onload=()=>document.querySelector('.avatar-box').replaceChildren(logo); logo.src='logo.png';
+// 3) شعار الجامعة: يظهر إذا أضفت logo.jpg
+const logo=new Image(); logo.alt='شعار الجامعة'; logo.onload=()=>document.querySelector('.avatar-box').replaceChildren(logo); logo.src='logo.jpg';
 
 // 4) أيقونة ولون لكل مقرر
 const looks=[['fa-database','#2563eb'],['fa-square-root-variable','#7c3aed'],['fa-screwdriver-wrench','#059669'],['fa-network-wired','#0891b2'],['fa-code','#db2777'],['fa-landmark','#b45309']];
