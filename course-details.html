@@ -182,6 +182,7 @@
             .footer-copyright { margin-right: 0; }
         }
     </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -465,6 +466,8 @@
         }
 
         function playInPage(url, title) {
+            const sid = localStorage.getItem('it_logged_id');
+            if (sid && courseKey) db.collection('activity').doc(sid).set({ week: { [(d => { d.setDate(d.getDate() - (d.getDay() + 1) % 7); return d.toLocaleDateString('en-CA'); })(new Date())]: firebase.firestore.FieldValue.arrayUnion(url) }, last: { course: courseKey, title: title }, views: { [courseKey]: firebase.firestore.FieldValue.arrayUnion(url) } }, { merge: true }).catch(console.error);
             const container = document.getElementById('main-player-box');
             const target = document.getElementById('player-target');
             container.style.display = 'block';
